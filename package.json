@@ -9,7 +9,7 @@
   "scripts": {
     "build": "pnpm run -r build",
     "prepare": "pnpm simple-git-hooks",
-    "relink": "pnpm run -r relink",
+    "relink": "pnpm run build && pnpm run -r relink",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix"
   },
