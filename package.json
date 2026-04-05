@@ -10,6 +10,7 @@
     "lint": "eslint .",
     "build": "pnpm run -r build",
     "prepare": "pnpm simple-git-hooks",
+    "relink": "pnpm run -r relink",
     "lint:fix": "eslint . --fix"
   },
   "devDependencies": {

@@ -10,6 +10,7 @@
     "de-port": "./dist/cli.mjs"
   },
   "scripts": {
-    "build": "tsdown"
+    "build": "tsdown",
+    "relink": "pnpm link --global"
   }
 }
