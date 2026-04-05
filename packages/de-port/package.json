@@ -6,7 +6,9 @@
   "license": "ISC",
   "keywords": [],
   "main": "/dist/index.mjs",
-  "bin": "./dist/cli.mjs",
+  "bin": {
+    "de-port": "./dist/cli.mjs"
+  },
   "scripts": {
     "build": "tsdown"
   }
