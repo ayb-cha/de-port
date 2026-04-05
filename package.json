@@ -7,10 +7,10 @@
   "license": "MIT",
   "keywords": [],
   "scripts": {
-    "lint": "eslint .",
     "build": "pnpm run -r build",
     "prepare": "pnpm simple-git-hooks",
     "relink": "pnpm run -r relink",
+    "lint": "eslint .",
     "lint:fix": "eslint . --fix"
   },
   "devDependencies": {
