@@ -9,6 +9,7 @@
   "scripts": {
     "lint": "eslint .",
     "build": "pnpm run -r build",
+    "prepare": "pnpm simple-git-hooks",
     "lint:fix": "eslint . --fix"
   },
   "devDependencies": {
