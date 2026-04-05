@@ -1,0 +1,13 @@
+{
+  "name": "de-port",
+  "version": "0.0.1",
+  "description": "say port no more",
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "main": "/dist/index.mjs",
+  "bin": "./dist/cli.mjs",
+  "scripts": {
+    "build": "tsdown"
+  }
+}

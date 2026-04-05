@@ -1,0 +1,24 @@
+{
+  "name": "de-port",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "say port no more",
+  "author": "",
+  "license": "MIT",
+  "keywords": [],
+  "scripts": {
+    "lint": "eslint .",
+    "build": "pnpm run -r build",
+    "lint:fix": "eslint . --fix"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^8.0.0",
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "@types/node": "^24.9.2",
+    "eslint": "^9.39.2",
+    "lint-staged": "^16.2.7",
+    "simple-git-hooks": "^2.13.1",
+    "tsdown": "^0.21.7"
+  }
+}
