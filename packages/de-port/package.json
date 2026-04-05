@@ -11,7 +11,7 @@
   },
   "scripts": {
     "build": "tsdown",
-    "typecheck": "tsgo --noEmit",
+    "type-check": "tsgo --noEmit",
     "relink": "pnpm link --global"
   }
 }

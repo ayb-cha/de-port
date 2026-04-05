@@ -10,7 +10,7 @@
     "build": "pnpm run -r build",
     "prepare": "pnpm simple-git-hooks",
     "relink": "pnpm run build && pnpm run -r relink",
-    "type-check": "pnpm run -r typecheck",
+    "type-check": "pnpm run -r type-check",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix"
   },
