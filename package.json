@@ -10,6 +10,7 @@
     "build": "pnpm run -r build",
     "prepare": "pnpm simple-git-hooks",
     "relink": "pnpm run build && pnpm run -r relink",
+    "type-check": "pnpm run -r typecheck",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix"
   },
@@ -18,6 +19,7 @@
     "@commitlint/cli": "^19.6.1",
     "@commitlint/config-conventional": "^19.6.0",
     "@types/node": "^24.9.2",
+    "@typescript/native-preview": "7.0.0-dev.20260405.1",
     "eslint": "^9.39.2",
     "lint-staged": "^16.2.7",
     "simple-git-hooks": "^2.13.1",
